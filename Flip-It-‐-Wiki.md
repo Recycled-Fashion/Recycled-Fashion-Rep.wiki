@@ -202,29 +202,51 @@ Special packaging instructions for code and media are considered part of the req
 * _Payment Gateway Interface:_
 
   **a) Name:** Payment Gateway Interface
+
   **b) Purpose:** Facilitates secure processing of financial transactions for purchases.
+
   **c) Source/Destination:** External payment services.
+
   **d) Valid Range/Accuracy/Tolerance:** Transaction data must be accurate, within specified transaction limits.
+
   **e) Units of Measure:** Monetary units (currency).
+
   **f) Timing:** Real-time processing during checkout.
+
   **g) Relationships:** Linked to the completion of a purchase transaction.
+
   **h) Screen Formats/Organization:** Integrated into the checkout page with secure fields.
+
   **i) Window Formats/Organization:** May open in a secure pop-up window during checkout.
+
   **j) Data Formats:** Encrypted transaction data format.
+
   **k) Command Formats:** Secure transaction initiation commands.
+
   **l) End Messages:** Confirmation of successful payment or error messages.
 
 * _Logistics API Interface:_
 
   **a) Name:** Logistics API Interface
+
   **b) Purpose:** Manages shipment tracking and delivery confirmation.
+
   **c) Source/Destination:** External logistics services.
+
   **d) Valid Range/Accuracy/Tolerance:** Accurate tracking information within defined tolerances.
+
   **e) Units of Measure:** Shipment status and delivery confirmation.
+
   **f) Timing:** Real-time tracking updates and delivery confirmation.
+
   **g) Relationships:** Linked to the completion of a purchase transaction.
+
   **h) Screen Formats/Organization:** Shipment tracking details integrated into the user's profile and transaction history.
+
   **i) Window Formats/Organization:** May open in a separate window for detailed tracking information.
+
   **j) Data Formats:** API-compatible shipment and delivery data format.
+
   **k) Command Formats:** Secure tracking initiation and confirmation commands.
+
   **l) End Messages:** Shipment tracking updates and delivery confirmation messages.
