@@ -198,12 +198,8 @@ Special packaging instructions for code and media are considered part of the req
 # 3. Specific Requirements
 
 ## 3.1 External Interfaces
-
 	
- _Payment Gateway Interface:_
-
-
-
+*  _Payment Gateway Interface:_
   **a) Name:** Payment Gateway Interface
 
   **b) Purpose:** Facilitates secure processing of financial transactions for purchases.
@@ -228,12 +224,7 @@ Special packaging instructions for code and media are considered part of the req
 
   **l) End Messages:** Confirmation of successful payment or error messages.
 
-
-
-_Logistics API Interface:_
-
-
-
+* _Logistics API Interface:_
   **a) Name:** Logistics API Interface
 
   **b) Purpose:** Manages shipment tracking and delivery confirmation.
