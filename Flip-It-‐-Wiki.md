@@ -201,29 +201,29 @@ Special packaging instructions for code and media are considered part of the req
 	
 *  _Payment Gateway Interface:_
 
-  **a) Name:** Payment Gateway Interface
+   **a) Name:** Payment Gateway Interface
 
-  **b) Purpose:** Facilitates secure processing of financial transactions for purchases.
+   **b) Purpose:** Facilitates secure processing of financial transactions for purchases.
 
-  **c) Source/Destination:** External payment services.
+   **c) Source/Destination:** External payment services.
 
-  **d) Valid Range/Accuracy/Tolerance:** Transaction data must be accurate, within specified transaction limits.
+   **d) Valid Range/Accuracy/Tolerance:** Transaction data must be accurate, within specified transaction limits.
 
-  **e) Units of Measure:** Monetary units (currency).
+   **e) Units of Measure:** Monetary units (currency).
 
-  **f) Timing:** Real-time processing during checkout.
+   **f) Timing:** Real-time processing during checkout.
 
-  **g) Relationships:** Linked to the completion of a purchase transaction.
+   **g) Relationships:** Linked to the completion of a purchase transaction.
 
-  **h) Screen Formats/Organization:** Integrated into the checkout page with secure fields.
+   **h) Screen Formats/Organization:** Integrated into the checkout page with secure fields.
 
-  **i) Window Formats/Organization:** May open in a secure pop-up window during checkout.
+   **i) Window Formats/Organization:** May open in a secure pop-up window during checkout.
 
-  **j) Data Formats:** Encrypted transaction data format.
+   **j) Data Formats:** Encrypted transaction data format.
 
-  **k) Command Formats:** Secure transaction initiation commands.
+   **k) Command Formats:** Secure transaction initiation commands.
 
-  **l) End Messages:** Confirmation of successful payment or error messages.
+   **l) End Messages:** Confirmation of successful payment or error messages.
 
 
 * _Logistics API Interface:_
