@@ -1,96 +1,45 @@
 # Flip It Wiki
 
-## 1. Introduction
+# ## 1. Introduction:
+## 1.1 Purpose:
+The main objective of this software is to establish an online platform dedicated to the buying and selling of used clothing. The goal is to facilitate a virtual space where users can efficiently and securely list, browse and purchase second-hand clothing.
+Motivated by the scarcity of platforms specialized in the commercialization of used clothing, our software seeks to fill this gap in the market, providing users with a unique experience for the transaction of previously used clothing, thus providing a solution to environmental problems related to the mass production of these garments, promoting a responsible use of the economy as it forms a culture of consumption and through this model gives great reliability to customers and is an opportunity as there is a shortage in this type of platforms.
 
+## 1.2 Scope:
+**a) Software Products: Clothing Listing Portal: **
+* This module will allow users to create profiles and list used clothing items for sale. It will include functions to upload images, describe the condition of the garment and set prices.
+* Search and Filter Engine: It will provide users with advanced search and filtering tools to find specific garments, based on categories, sizes, brands, etc.
+* Transaction Management System: Will facilitate the buying and selling process, including features for shopping cart management, secure payments and shipment tracking.
+* User Profiles and Evaluations: It will allow users to create profiles, manage their listings and leave reviews after each transaction to foster trust and transparency in the community.
+**b) Software Product Functionalities:**
+* Clothing Listing Portal: Creating user profiles, Uploading images and detailed descriptions of garments and Setting prices and conditions.
+* Search and Filtering Engine: Advanced search by categories, sizes, brands, etc. and filtering to improve the accuracy of the results.
+* Transaction Management System: Shopping carts to consolidate multiple purchases, secure payment gateways and shipment tracking and delivery confirmation.
+* User Profiles and Evaluations: Creation and management of personal profiles and a system for evaluation and feedback after each transaction..
+**c) Software Application:**
+The platform's main objective is to provide users with an efficient and secure virtual environment to buy and sell used clothes.
+* _Benefits:_ It fosters environmental sustainability by promoting the reuse of garments, contributing to the reduction of textile waste.
+* _Objectives:_ To establish a community committed to responsible consumption practices, providing a buying and selling experience centred on trust and transparency.
+* _Goals:_ To facilitate an increasing number of successful transactions, build an engaged user base and contribute positively to the environment.
+d) Consistency with Similar Statements:
+This scope is aligned with the vision to promote sustainability and the circular economy, as described in the higher level specification. Furthermore, it is aligned with the responsible consumption principles outlined in the initial vision of the project.
 
-El objetivo principal de este software es establecer una plataforma en línea dedicada a la compra y venta de ropa usada. La meta es facilitar un espacio virtual donde los usuarios puedan listar, explorar y adquirir prendas de segunda mano de manera eficiente y segura.
-Motivado por la escasez de plataformas especializadas en la comercialización de ropa usada, nuestro software busca llenar este vacío en el mercado, brindando a los usuarios una experiencia única para la transacción de prendas de vestir previamente utilizadas, de esta forma se daría solución a problemas ambientales relacionados con la producción masiva de estas prendas, fomenta un uso de la economía de forma responsable ya que se forma una cultura de consumo y por medio de este modelo se da gran fiabilidad a los clientes y es una oportunidad ya que hay escasez en este tipo de plataformas.
+## 1.3 Product overview:
+* _Context of the software system:_ The platform for buying and selling used clothing is developed in response to the growing need for a specialized solution for the exchange of second-hand clothing. In an environment where environmental sustainability is becoming increasingly crucial, this platform seeks to provide users with an accessible and efficient alternative for the responsible acquisition and disposal of used clothing.
+* _Software system design:_ The system is focused on creating a user-friendly and secure virtual environment. Key modules include a clothing listing portal, an advanced search engine, a transaction management system and user profiles with evaluation and feedback functions. The user interface will be designed in an intuitive way to encourage participation and provide a seamless experience for users.
+* _Project background:_ The lack of platforms dedicated exclusively to used clothing has motivated the initiative of this project. Noting the scarcity of specialized options, an opportunity was identified to fill this gap in the market. The vision of the project is based on promoting environmental sustainability by encouraging the reuse of garments, thus contributing to the reduction of the negative impact of the textile industry on the environment.
+* _Benefits and added value:_ The platform not only offers an efficient solution for buying and selling used clothes, but also promotes the adoption of sustainable practices. Benefits include reducing textile waste, extending the life span of garments and building a community committed to the circular economy and responsible consumption.
+* _Future vision:_ The project aims to become the leading online platform for buying and selling used clothing, serving as a benchmark for sustainability and conscious consumption. The long-term vision includes the continuous growth of the user base, the expansion of innovative features and the consolidation of a digital space that inspires trust and contributes positively to the environment.
 
-Alcance 
-a)	Productos de Software
-
-- Portal de Listado de Ropa: Este módulo permitirá a los usuarios crear perfiles y listar prendas de ropa usada para su venta. Incluirá funciones para cargar imágenes, describir el estado de la prenda y establecer precios.
-
-- Motor de Búsqueda y Filtrado: Proporcionará a los usuarios herramientas avanzadas de búsqueda y filtrado para encontrar prendas específicas, basadas en categorías, tallas, marcas, etc.
-
-- Sistema de Gestión de Transacciones: Facilitará el proceso de compraventa, incluyendo funciones para la gestión de carritos de compras, pagos seguros y seguimiento de envíos.
-
-- Perfiles de Usuario y Evaluaciones: Permitirá a los usuarios crear perfiles, gestionar sus listados y dejar evaluaciones después de cada transacción para fomentar la confianza y la transparencia en la comunidad.
-
-b)	Funcionalidades de los Productos de Software
-
-- Portal de Listado de Ropa: Creación de perfiles de usuario, Carga de imágenes y descripciones detalladas de prendas y Establecimiento de precios y condiciones.
-
-- Motor de Búsqueda y Filtrado: Búsqueda avanzada por categorías, tallas, marcas, etc. y filtrado para mejorar la precisión de los resultados.
-
-- Sistema de Gestión de Transacciones: Carritos de compras para consolidar múltiples compras, pasarelas de pago seguras y seguimiento de envíos y confirmación de entrega.
-
-- Perfiles de Usuario y Evaluaciones: Creación y gestión de perfiles personales y sistema de evaluación y comentarios después de cada transacción.
-
-c)	Aplicación del Software
-
-La plataforma tiene como objetivo principal proporcionar a los usuarios un entorno virtual eficiente y seguro para comprar y vender ropa usada.
-
--Beneficios: Fomenta la sostenibilidad ambiental al promover la reutilización de prendas, contribuyendo a la reducción de residuos textiles.
-
--Objetivos: Establecer una comunidad comprometida con prácticas responsables de consumo, proporcionando una experiencia de compra y venta centrada en la confianza y la transparencia.
-
--Metas: Facilitar un número creciente de transacciones exitosas, construir una base de usuarios comprometidos y contribuir positivamente al medio ambiente.
-
-d)	Coherencia con Declaraciones Similares:
-
-Este alcance está alineado con la visión de promover la sostenibilidad y la economía circular, como se describió en la especificación de nivel superior. Además, se ajusta a los principios de consumo responsable delineados en la visión inicial del proyecto.
-
-Descripción del producto
-
--Contexto del sistema de software: La plataforma de compra y venta de ropa usada se desarrolla en respuesta a la creciente necesidad de una solución especializada para el intercambio de prendas de vestir de segunda mano. En un entorno donde la sostenibilidad ambiental se vuelve cada vez más crucial, esta plataforma busca proporcionar a los usuarios una alternativa accesible y eficiente para la adquisición y disposición responsable de la ropa usada.
-
--Diseño del sistema de software: El sistema está centrado en la creación de un entorno virtual fácil de usar y seguro. Los módulos clave incluyen un portal de listado de ropa, un motor de búsqueda avanzada, un sistema de gestión de transacciones y perfiles de usuario con funciones de evaluación y comentarios. La interfaz de usuario se diseñará de manera intuitiva para fomentar la participación y brindar una experiencia sin complicaciones a los usuarios.
-
--Antecedentes del proyecto: La falta de plataformas dedicadas exclusivamente a la ropa usada ha motivado la iniciativa de este proyecto. Observando la escasez de opciones especializadas, se identificó una oportunidad para llenar este vacío en el mercado. La visión del proyecto se basa en promover la sostenibilidad ambiental al alentar la reutilización de prendas, contribuyendo así a la reducción del impacto negativo de la industria textil en el medio ambiente.
-
--Beneficios y valor agregado: La plataforma no solo ofrece una solución eficiente para la compra y venta de ropa usada, sino que también promueve la adopción de prácticas sostenibles. Los beneficios incluyen la reducción de residuos textiles, la prolongación de la vida útil de las prendas y la construcción de una comunidad comprometida con la economía circular y el consumo responsable.
-
--Visión futura: El proyecto aspira a convertirse en la principal plataforma en línea para la compra y venta de ropa usada, sirviendo como un referente en sostenibilidad y consumo consciente. La visión a largo plazo incluye el crecimiento continuo de la base de usuarios, la expansión de características innovadoras y la consolidación de un espacio digital que inspire confianza y contribuya positivamente al medio ambiente.
-
-Perspectiva del producto 
-
-a) Interfaces del Sistema:
-
-La plataforma de compra y venta de ropa usada se integra como un componente independiente pero colaborativo en el ecosistema más amplio de comercio electrónico. La interfaz del sistema se conecta con servicios de pago en línea para facilitar transacciones seguras y con servicios de logística para rastrear y gestionar envíos.
-
-
-
-
-b) Interfaces de Usuario:
-
-La interfaz de usuario se diseña para ser intuitiva y fácil de usar. Incluye páginas de listado de productos, perfiles de usuario y un panel de búsqueda avanzada. Se conecta directamente con la base de datos del sistema para recuperar información actualizada sobre listados y perfiles de usuario.
-
-c) Interfaces de Hardware:
-
-La plataforma es compatible con dispositivos estándar, como computadoras, tabletas y teléfonos inteligentes. Utiliza la capacidad de almacenamiento y procesamiento de hardware del servidor para gestionar bases de datos, transacciones y almacenamiento de imágenes.
-
-d) Interfaces de Software:
-
-El software utiliza bibliotecas y frameworks estándar para el desarrollo web. Se integra con servicios de autenticación para garantizar la seguridad de los perfiles de usuario y utiliza protocolos de encriptación para proteger la información sensible durante las transacciones.
-
-e) Interfaces de Comunicaciones:
-
-La plataforma se comunica con servicios externos a través de API para la gestión de pagos y envíos. Utiliza protocolos HTTPS para garantizar la seguridad en las comunicaciones entre el cliente y el servidor.
-
-f) Memoria:
-
-La memoria del sistema se utiliza para almacenar información de usuarios, listados de productos y transacciones. La gestión eficiente de la memoria es esencial para garantizar un rendimiento óptimo del sistema.
-
-g) Operaciones:
-
-Las operaciones del sistema incluyen la creación y gestión de perfiles de usuario, la publicación de listados de productos, la búsqueda y compra de productos, así como la gestión de transacciones y evaluaciones. Todas estas operaciones interactúan de manera coordinada para brindar una experiencia integral al usuario.
-
-
-
-h) Requisitos de Adecuación del Sitio:
-
-La plataforma requiere conectividad a Internet para su funcionamiento óptimo. La interfaz de usuario está diseñada para ser compatible con diferentes tamaños de pantalla y navegadores web. La carga de imágenes está optimizada para facilitar una experiencia fluida, incluso en conexiones de baja velocidad.
+### 1.3.1 Product perspective:
+**a) Interfaces del Sistema:** La plataforma de compra y venta de ropa usada se integra como un componente independiente pero colaborativo en el ecosistema más amplio de comercio electrónico. La interfaz del sistema se conecta con servicios de pago en línea para facilitar transacciones seguras y con servicios de logística para rastrear y gestionar envíos.
+**b) Interfaces de Usuario:** La interfaz de usuario se diseña para ser intuitiva y fácil de usar. Incluye páginas de listado de productos, perfiles de usuario y un panel de búsqueda avanzada. Se conecta directamente con la base de datos del sistema para recuperar información actualizada sobre listados y perfiles de usuario.
+**c) Interfaces de Hardware:** La plataforma es compatible con dispositivos estándar, como computadoras, tabletas y teléfonos inteligentes. Utiliza la capacidad de almacenamiento y procesamiento de hardware del servidor para gestionar bases de datos, transacciones y almacenamiento de imágenes.
+**d) Interfaces de Software:** El software utiliza bibliotecas y frameworks estándar para el desarrollo web. Se integra con servicios de autenticación para garantizar la seguridad de los perfiles de usuario y utiliza protocolos de encriptación para proteger la información sensible durante las transacciones.
+**e) Interfaces de Comunicaciones: **La plataforma se comunica con servicios externos a través de API para la gestión de pagos y envíos. Utiliza protocolos HTTPS para garantizar la seguridad en las comunicaciones entre el cliente y el servidor.
+**f) Memoria:** La memoria del sistema se utiliza para almacenar información de usuarios, listados de productos y transacciones. La gestión eficiente de la memoria es esencial para garantizar un rendimiento óptimo del sistema.
+**g) Operaciones:** Las operaciones del sistema incluyen la creación y gestión de perfiles de usuario, la publicación de listados de productos, la búsqueda y compra de productos, así como la gestión de transacciones y evaluaciones. Todas estas operaciones interactúan de manera coordinada para brindar una experiencia integral al usuario.
+**h) Requisitos de Adecuación del Sitio:** La plataforma requiere conectividad a Internet para su funcionamiento óptimo. La interfaz de usuario está diseñada para ser compatible con diferentes tamaños de pantalla y navegadores web. La carga de imágenes está optimizada para facilitar una experiencia fluida, incluso en conexiones de baja velocidad.
 
 Funciones del producto
 
