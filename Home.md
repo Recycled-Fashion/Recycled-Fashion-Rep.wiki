@@ -1,11 +1,11 @@
-Welcome to the Recycled-Fashion-Rep wiki!
+# Flip It Wiki
 
-Introducción 
+## 1. Introduction
 
-Propósito
 
 El objetivo principal de este software es establecer una plataforma en línea dedicada a la compra y venta de ropa usada. La meta es facilitar un espacio virtual donde los usuarios puedan listar, explorar y adquirir prendas de segunda mano de manera eficiente y segura.
 Motivado por la escasez de plataformas especializadas en la comercialización de ropa usada, nuestro software busca llenar este vacío en el mercado, brindando a los usuarios una experiencia única para la transacción de prendas de vestir previamente utilizadas, de esta forma se daría solución a problemas ambientales relacionados con la producción masiva de estas prendas, fomenta un uso de la economía de forma responsable ya que se forma una cultura de consumo y por medio de este modelo se da gran fiabilidad a los clientes y es una oportunidad ya que hay escasez en este tipo de plataformas.
+
 Alcance 
 a)	Productos de Software
 
