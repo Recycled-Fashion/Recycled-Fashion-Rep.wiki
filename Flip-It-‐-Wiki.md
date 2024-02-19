@@ -337,57 +337,57 @@ _User Profile Information:_
 
 _Clothing Listing Details:_
 
- **a) Types of Information:** The database will store detailed information about each clothing listing, including images, descriptions, and pricing.
+* **a) Types of Information:** The database will store detailed information about each clothing listing, including images, descriptions, and pricing.
 
- **b) Frequency of Use:** Clothing listings are frequently accessed during search, browsing, and transaction processes.
+*  **b) Frequency of Use:** Clothing listings are frequently accessed during search, browsing, and transaction processes.
 
- **c) Accessing Capabilities:** Read access is provided to users for viewing listings, and write access is granted for creating and updating listings.
+*  **c) Accessing Capabilities:** Read access is provided to users for viewing listings, and write access is granted for creating and updating listings.
 
- **d) Data Entities and Relationships:** Clothing listings are linked to user profiles, transactions, and user reviews, forming essential relationships for transactional activities.
+*  **d) Data Entities and Relationships:** Clothing listings are linked to user profiles, transactions, and user reviews, forming essential relationships for transactional activities.
 
- **e) Integrity Constraints:** References to valid user profiles and relationships between listings and transactions are maintained to ensure data accuracy.
+*  **e) Integrity Constraints:** References to valid user profiles and relationships between listings and transactions are maintained to ensure data accuracy.
 
- **f) Data Retention Requirements:** Clothing listings are retained for ongoing accessibility and historical reference.
+*  **f) Data Retention Requirements:** Clothing listings are retained for ongoing accessibility and historical reference.
 
 _Transaction Records:_
 
- **a) Types of Information:** The database will store transaction records, including details about purchases, payments, and shipment tracking.
+* **a) Types of Information:** The database will store transaction records, including details about purchases, payments, and shipment tracking.
 
- **b) Frequency of Use:** Transaction records are frequently accessed during transaction management and order tracking.
+*  **b) Frequency of Use:** Transaction records are frequently accessed during transaction management and order tracking.
 
- **c) Accessing Capabilities:** Read access is granted to users for viewing transaction histories, and write access is provided for recording new transactions.
+*  **c) Accessing Capabilities:** Read access is granted to users for viewing transaction histories, and write access is provided for recording new transactions.
 
- **d) Data Entities and Relationships:** Transactions are linked to user profiles, clothing listings, and reviews, establishing critical relationships for accurate tracking.
+*  **d) Data Entities and Relationships:** Transactions are linked to user profiles, clothing listings, and reviews, establishing critical relationships for accurate tracking.
 
- **e) Integrity Constraints:** Valid references to user profiles and clothing listings are enforced to maintain transaction data accuracy.
+*  **e) Integrity Constraints:** Valid references to user profiles and clothing listings are enforced to maintain transaction data accuracy.
 
- **f) Data Retention Requirements:** Transaction records are retained for historical and auditing purposes, ensuring a comprehensive view of past transactions.
+*  **f) Data Retention Requirements:** Transaction records are retained for historical and auditing purposes, ensuring a comprehensive view of past transactions.
 
 _User Reviews and Ratings:_
 
- **a) Types of Information:** The database will store user-generated reviews and ratings associated with specific transactions and clothing listings.
+* **a) Types of Information:** The database will store user-generated reviews and ratings associated with specific transactions and clothing listings.
 
- **b) Frequency of Use:** Reviews and ratings are accessed during user profile views and for evaluating the reputation of clothing listings.
+*  **b) Frequency of Use:** Reviews and ratings are accessed during user profile views and for evaluating the reputation of clothing listings.
 
- **c) Accessing Capabilities:** Read access is granted to users for viewing reviews, and write access is provided for leaving new reviews.
+*  **c) Accessing Capabilities:** Read access is granted to users for viewing reviews, and write access is provided for leaving new reviews.
 
- **d) Data Entities and Relationships:** Reviews and ratings are linked to user profiles, transactions, and clothing listings, forming integral relationships for trust-building.
+*  **d) Data Entities and Relationships:** Reviews and ratings are linked to user profiles, transactions, and clothing listings, forming integral relationships for trust-building.
 
- **e) Integrity Constraints:** References to valid transactions and listings are maintained to ensure the accuracy and relevance of user reviews.
+*  **e) Integrity Constraints:** References to valid transactions and listings are maintained to ensure the accuracy and relevance of user reviews.
 
- **f) Data Retention Requirements:** User reviews and ratings are retained for ongoing transparency and reputation management.
+*  **f) Data Retention Requirements:** User reviews and ratings are retained for ongoing transparency and reputation management.
 
 _System Logs for Auditing:_
 
- **a) Types of Information:** The database will store system logs capturing user interactions, security events, and platform activities.
+* **a) Types of Information:** The database will store system logs capturing user interactions, security events, and platform activities.
 
- **b) Frequency of Use:** System logs are accessed periodically for auditing, analysis, and identifying potential security issues.
+*  **b) Frequency of Use:** System logs are accessed periodically for auditing, analysis, and identifying potential security issues.
 
- **c) Accessing Capabilities:** Read access is typically restricted to administrators for security and auditing purposes.
+*  **c) Accessing Capabilities:** Read access is typically restricted to administrators for security and auditing purposes.
 
- **d) Data Entities and Relationships:** System logs may be linked to user profiles for auditing user activities and ensuring platform security.
+*  **d) Data Entities and Relationships:** System logs may be linked to user profiles for auditing user activities and ensuring platform security.
 
- **e) Integrity Constraints:** Timestamps and security-related metadata are maintained to ensure the integrity and accuracy of system logs.
+*  **e) Integrity Constraints:** Timestamps and security-related metadata are maintained to ensure the integrity and accuracy of system logs.
 
- **f) Data Retention Requirements:** System logs are retained for a defined period to facilitate auditing, analysis, and security monitoring.
+*  **f) Data Retention Requirements:** System logs are retained for a defined period to facilitate auditing, analysis, and security monitoring.
 
