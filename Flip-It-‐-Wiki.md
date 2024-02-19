@@ -391,3 +391,19 @@ _System Logs for Auditing:_
 
 *  **f) Data Retention Requirements:** System logs are retained for a defined period to facilitate auditing, analysis, and security monitoring.
 
+## 3.6 Design constraints
+
+**1. Integration with Legacy Systems:**
+Our system design needs to smoothly work with existing legacy systems used by third-party payment gateways and logistics services. This means we can't make big changes to how things currently work. We have to keep things compatible. We want to keep offering the same payment and logistics services without interruption. Plus, it's a must to follow external rules and standards.
+
+**2. Data Storage in Online Repository: **
+Some really important data, like user profiles and transactions, has to be kept safe in an online storage system. This is non-negotiable. Storing this crucial info online gives us backup options and makes sure our data stays safe and accessible. We're doing this to beef up security and make sure we don't lose any data, ever.
+
+**3. Compliance with Privacy Regulations:**
+Privacy matters. Our system design has to follow local and international privacy rules. No exceptions. We need to be careful with how we handle and process data. It's not just about following the law; it's about building trust with our users, doing things right, and being ethical.
+
+**4. Scalability for Future Growth:**
+We're planning ahead. Our system needs to handle more users and extra features down the line. This is non-negotiable. We're making sure our design can grow without causing problems. We expect more people to use our platform, and we want to be ready for that growth without any hiccups.
+
+**5. Secure Communication Protocols:**
+Everything needs to be super secure. All communication between the client and server has to be encrypted using HTTPS. No shortcuts here. We're using top-notch security measures to protect user data during transactions. Keeping things secure is non-negotiable, and we want to follow the best practices in security.
