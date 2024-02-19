@@ -83,37 +83,20 @@ The platform requires Internet connectivity for optimal operation. The user inte
 * _General Characteristics:_ Mostly individuals and small businesses and variety in educational levels and online sales experience.
 * _Influences on Usability:_ Intuitive and easy to use user interface is valued due to diversity in experience levels and may have varied technical knowledge, from beginners to more advanced users.
 
-Buyer Users:
-General Characteristics:
-Diversity in ages and educational backgrounds and variety in online shopping experience.
-Influences on Usability:
-They will benefit from a simple and accessible interface.
+**Buyer Users:**
+* _General Characteristics:_ Diversity in ages and educational backgrounds and variety in online shopping experience.
+* _Influences on Usability:_ They will benefit from a simple and accessible interface.
 They may have different levels of comfort with online transactions.
 
-Usuarios Ambientalmente Conscientes:
+**Environmentally Conscious Users:**
+* _General Characteristics:_ Concerned about sustainability and textile waste reduction and possibly involved in responsible consumption practices.
+* _Influences on Usability:_ They will value clarity in communication about the positive environmental impact of the platform and will seek an experience that reflects ethical and sustainable values.
 
-Características Generales:
+**Functionally Diverse Users:**
+* _General Characteristics:_ Possible variability in motor and visual abilities and may require accessibility features.
+* _Influences on Usability:_ The platform must be compatible with assistive technologies and will require a design that facilitates navigation for users with varying abilities.
 
-Preocupados por la sostenibilidad y la reducción de residuos textiles y posiblemente involucrados en prácticas de consumo responsable.
-
-
-Influencias en la Usabilidad:
-
-Valorarán la claridad en la comunicación sobre el impacto ambiental positivo de la plataforma y buscarán una experiencia que refleje valores éticos y sostenibles.
-
-Usuarios con Diversidad Funcional:
-
-Características Generales:
-
-Posible variabilidad en las habilidades motoras y visuales y pueden requerir funciones de accesibilidad.
-
-Influencias en la Usabilidad:
-
-La plataforma debe ser compatible con tecnologías de asistencia y se necesitará un diseño que facilite la navegación para usuarios con diversas habilidades.
-
-Observaciones Generales:
-
-La interfaz de usuario se diseñará considerando la diversidad de habilidades y experiencia, se proporcionarán recursos educativos para usuarios menos familiarizados con compras en línea y las funciones de accesibilidad se integrarán para garantizar una experiencia inclusiva para todos los usuarios.
+**General Comments:** The user interface will be designed considering diversity of abilities and experience, educational resources will be provided for users less familiar with online shopping, and accessibility features will be integrated to ensure an inclusive experience for all users.
 
 Limitaciones
 
