@@ -152,24 +152,24 @@ The definitions provided are essential for a clear understanding of the SRS docu
 
 * _Sample input/output formats:_
 
- _Input format for listing a clothing item for sale:_
-  - Title
-  - Description
-  - Price
-  - Size
-  - Condition (e.g., new, gently used, like new)
-  - Photos of the item
-  - Category (e.g., tops, bottoms, dresses)
-  - Shipping details (optional)
+  - _Input format for listing a clothing item for sale:_
+   - Title
+   - Description
+   - Price
+   - Size
+   - Condition (e.g., new, gently used, like new)
+   - Photos of the item
+   - Category (e.g., tops, bottoms, dresses)
+   - Shipping details (optional)
 
- _Output format for search results:_
-  - List of clothing items matching search criteria
-  - Thumbnail image
-  - Title
-  - Price
-  - Seller's username
-  - Condition
-  - Rating (if available)
+  - _Output format for search results:_
+   - List of clothing items matching search criteria
+   - Thumbnail image
+   - Title
+   - Price
+   - Seller's username
+   - Condition
+   - Rating (if available)
 
 * _Cost analysis studies:_
 A study analyzing the potential revenue streams and associated costs for running the platform, including development, maintenance, marketing, and transaction processing fees.
