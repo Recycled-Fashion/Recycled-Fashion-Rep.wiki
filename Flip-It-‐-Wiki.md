@@ -13,9 +13,9 @@ Motivated by the scarcity of platforms specialized in the commercialization of u
 
 **b) Software Product Functionalities:**
 
-* Clothing Listing Portal: Creating user profiles, Uploading images and detailed descriptions of garments and Setting prices and conditions.
-* Search and Filtering Engine: Advanced search by categories, sizes, brands, etc. and filtering to improve the accuracy of the results.
-* Transaction Management System: Shopping carts to consolidate multiple purchases, secure payment gateways and shipment tracking and delivery confirmation.
+* _Clothing Listing Portal:_ Creating user profiles, Uploading images and detailed descriptions of garments and Setting prices and conditions.
+* _Search and Filtering Engine:_ Advanced search by categories, sizes, brands, etc. and filtering to improve the accuracy of the results.
+* _Transaction Management System:_ Shopping carts to consolidate multiple purchases, secure payment gateways and shipment tracking and delivery confirmation.
 * User Profiles and Evaluations: Creation and management of personal profiles and a system for evaluation and feedback after each transaction.
 
 **c) Software Application:**
@@ -150,9 +150,9 @@ The definitions provided are essential for a clear understanding of the SRS docu
 # 2 References:
 **a) Sample input/output formats, descriptions of cost analysis studies, or results of user surveys:**
 
-_Sample input/output formats:_
+* _Sample input/output formats:_
 
-* _Input format for listing a clothing item for sale:_
+* * _Input format for listing a clothing item for sale:_
   - Title
   - Description
   - Price
