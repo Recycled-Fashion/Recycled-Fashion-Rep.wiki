@@ -289,9 +289,21 @@ Validate listing information for accuracy and completeness.
 
 **17. Feedback Loop:** Establish a feedback loop for users to report issues. Promptly address reported issues and communicate resolutions.
 
-1**8. Data Retention:** Define data retention policies for user profiles, listings, and transactions. Ensure compliance with data protection regulations.
+**18. Data Retention:** Define data retention policies for user profiles, listings, and transactions. Ensure compliance with data protection regulations.
 
 **19. Legacy System Integration:** Integrate legacy systems or provided elements as required. Ensure seamless operation with existing components.
 
 **20. Performance Scalability:** Design the system to scale performance with an increasing number of users and transactions. Ensure smooth operation under both normal and peak workload conditions.
+
+## 3.3 Usability Requirements
+		
+**1. Effectiveness in Clothing Listing:** Users should be able to create a clothing listing within five minutes. This requirement ensures the effectiveness of the clothing listing process, promoting a quick and efficient way for users to showcase their items, enhancing the overall user experience.
+
+**2. Efficiency in Advanced Search:** Users must find a specific clothing item within three clicks or less using the advanced search and filtering options. This requirement emphasizes the efficiency of the search feature, streamlining the process for users to locate desired items promptly.
+
+**3. User Satisfaction with Transaction Confirmation:** After completing a transaction, users should receive a confirmation message within five seconds. Swift transaction confirmation contributes to user satisfaction, providing immediate feedback and assurance of a successful purchase or sale.
+
+**4. Intuitiveness of User Profile Management:** Users, regardless of technical expertise, should be able to customize their profiles easily within ten minutes. The intuitive design of user profile management ensures a seamless experience, catering to users with varying levels of technical proficiency.
+
+**5. Error Resolution Efficiency:** In case of an error during the transaction process, users should receive clear and actionable error messages guiding them to resolution within one minute. This requirement ensures that users can efficiently address any issues that may arise, reducing frustration and contributing to a positive user experience.
 
