@@ -6,22 +6,29 @@ The main objective of this software is to establish an online platform dedicated
 Motivated by the scarcity of platforms specialized in the commercialization of used clothing, our software seeks to fill this gap in the market, providing users with a unique experience for the transaction of previously used clothing, thus providing a solution to environmental problems related to the mass production of these garments, promoting a responsible use of the economy as it forms a culture of consumption and through this model gives great reliability to customers and is an opportunity as there is a shortage in this type of platforms.
 
 ## 1.2 Scope:
-** a) Software Products: Clothing Listing Portal: **
+**a) Software Products: Clothing Listing Portal:**
+
 * This module will allow users to create profiles and list used clothing items for sale. It will include functions to upload images, describe the condition of the garment and set prices.
 * Search and Filter Engine: It will provide users with advanced search and filtering tools to find specific garments, based on categories, sizes, brands, etc.
 * Transaction Management System: Will facilitate the buying and selling process, including features for shopping cart management, secure payments and shipment tracking.
 *User Profiles and Evaluations: It will allow users to create profiles, manage their listings and leave reviews after each transaction to foster trust and transparency in the community.
-** b) Software Product Functionalities: **
+
+**b) Software Product Functionalities:**
+
 * Clothing Listing Portal: Creating user profiles, Uploading images and detailed descriptions of garments and Setting prices and conditions.
 * Search and Filtering Engine: Advanced search by categories, sizes, brands, etc. and filtering to improve the accuracy of the results.
 * Transaction Management System: Shopping carts to consolidate multiple purchases, secure payment gateways and shipment tracking and delivery confirmation.
-* User Profiles and Evaluations: Creation and management of personal profiles and a system for evaluation and feedback after each transaction..
-** c) Software Application: **
+* User Profiles and Evaluations: Creation and management of personal profiles and a system for evaluation and feedback after each transaction.
+
+**c) Software Application:**
+
 The platform's main objective is to provide users with an efficient and secure virtual environment to buy and sell used clothes.
 * _Benefits:_ It fosters environmental sustainability by promoting the reuse of garments, contributing to the reduction of textile waste.
 * _Objectives:_ To establish a community committed to responsible consumption practices, providing a buying and selling experience centred on trust and transparency.
 * _Goals:_ To facilitate an increasing number of successful transactions, build an engaged user base and contribute positively to the environment.
+
 ** d) Consistency with Similar Statements: **
+
 This scope is aligned with the vision to promote sustainability and the circular economy, as described in the higher level specification. Furthermore, it is aligned with the responsible consumption principles outlined in the initial vision of the project.
 
 ## 1.3 Product overview:
