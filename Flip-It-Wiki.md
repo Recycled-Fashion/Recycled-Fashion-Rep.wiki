@@ -41,29 +41,29 @@ This scope is aligned with the vision to promote sustainability and the circular
 * _Future vision:_ The project aims to become the leading online platform for buying and selling used clothing, serving as a benchmark for sustainability and conscious consumption. The long-term vision includes the continuous growth of the user base, the expansion of innovative features and the consolidation of a digital space that inspires trust and contributes positively to the environment.
 
 ### 1.3.1 Product perspective:
-**a) Interfaces del Sistema:** 
-La plataforma de compra y venta de ropa usada se integra como un componente independiente pero colaborativo en el ecosistema más amplio de comercio electrónico. La interfaz del sistema se conecta con servicios de pago en línea para facilitar transacciones seguras y con servicios de logística para rastrear y gestionar envíos.
+**a) System Interfaces:**
+The used clothing buying and selling platform is integrated as an independent but collaborative component in the broader e-commerce ecosystem. The system interface connects with online payment services to facilitate secure transactions and with logistics services to track and manage shipments.
 
-**b) Interfaces de Usuario:** 
-La interfaz de usuario se diseña para ser intuitiva y fácil de usar. Incluye páginas de listado de productos, perfiles de usuario y un panel de búsqueda avanzada. Se conecta directamente con la base de datos del sistema para recuperar información actualizada sobre listados y perfiles de usuario.
+**b) User Interfaces: **
+The user interface is designed to be intuitive and easy to use. It includes product listing pages, user profiles and an advanced search panel. It connects directly to the system database to retrieve up-to-date listing and user profile information.
 
-**c) Interfaces de Hardware:** 
-La plataforma es compatible con dispositivos estándar, como computadoras, tabletas y teléfonos inteligentes. Utiliza la capacidad de almacenamiento y procesamiento de hardware del servidor para gestionar bases de datos, transacciones y almacenamiento de imágenes.
+**c) Hardware Interfaces:** The platform is compatible with standard devices. 
+The platform is compatible with standard devices such as computers, tablets and smartphones. It uses the server's hardware storage and processing capacity to manage databases, transactions and image storage.
 
-**d) Interfaces de Software:** 
-El software utiliza bibliotecas y frameworks estándar para el desarrollo web. Se integra con servicios de autenticación para garantizar la seguridad de los perfiles de usuario y utiliza protocolos de encriptación para proteger la información sensible durante las transacciones.
+**d) Software Interfaces:**
+The software uses standard libraries and frameworks for web development. It integrates with authentication services to ensure the security of user profiles and uses encryption protocols to protect sensitive information during transactions.
 
-**e) Interfaces de Comunicaciones: **
-La plataforma se comunica con servicios externos a través de API para la gestión de pagos y envíos. Utiliza protocolos HTTPS para garantizar la seguridad en las comunicaciones entre el cliente y el servidor.
+**e) Communications Interfaces:**
+The platform communicates with external services through APIs for payment and shipping management. It uses HTTPS protocols to ensure secure communications between client and server.
 
-**f) Memoria:** 
-La memoria del sistema se utiliza para almacenar información de usuarios, listados de productos y transacciones. La gestión eficiente de la memoria es esencial para garantizar un rendimiento óptimo del sistema.
+**f) Memory:**
+System memory is used to store user information, product listings and transactions. Efficient memory management is essential to ensure optimal system performance.
 
-**g) Operaciones:** 
-Las operaciones del sistema incluyen la creación y gestión de perfiles de usuario, la publicación de listados de productos, la búsqueda y compra de productos, así como la gestión de transacciones y evaluaciones. Todas estas operaciones interactúan de manera coordinada para brindar una experiencia integral al usuario.
+**g) Operations:**
+System operations include creating and managing user profiles, publishing product listings, searching and purchasing products, as well as managing transactions and evaluations. All of these operations interact in a coordinated manner to provide a comprehensive user experience.
 
-**h) Requisitos de Adecuación del Sitio:** 
-La plataforma requiere conectividad a Internet para su funcionamiento óptimo. La interfaz de usuario está diseñada para ser compatible con diferentes tamaños de pantalla y navegadores web. La carga de imágenes está optimizada para facilitar una experiencia fluida, incluso en conexiones de baja velocidad.
+**h) Site Adequacy Requirements:**
+The platform requires Internet connectivity for optimal operation. The user interface is designed to be compatible with different screen sizes and web browsers. Image loading is optimized to facilitate a smooth experience, even on low speed connections.
 
 Funciones del producto
 
