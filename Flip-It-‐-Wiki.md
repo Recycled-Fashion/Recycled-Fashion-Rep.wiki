@@ -225,6 +225,7 @@ Special packaging instructions for code and media are considered part of the req
 
   **l) End Messages:** Confirmation of successful payment or error messages.
 
+
 * _Logistics API Interface:_
 
   **a) Name:** Logistics API Interface
