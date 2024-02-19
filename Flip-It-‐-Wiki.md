@@ -152,7 +152,7 @@ The definitions provided are essential for a clear understanding of the SRS docu
 
 * _Sample input/output formats:_
 
-* * _Input format for listing a clothing item for sale:_
++ _Input format for listing a clothing item for sale:_
   - Title
   - Description
   - Price
@@ -162,7 +162,7 @@ The definitions provided are essential for a clear understanding of the SRS docu
   - Category (e.g., tops, bottoms, dresses)
   - Shipping details (optional)
 
-* _Output format for search results:_
++ _Output format for search results:_
   - List of clothing items matching search criteria
   - Thumbnail image
   - Title
