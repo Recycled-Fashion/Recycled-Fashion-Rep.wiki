@@ -44,7 +44,7 @@ This scope is aligned with the vision to promote sustainability and the circular
 **a) System Interfaces:**
 The used clothing buying and selling platform is integrated as an independent but collaborative component in the broader e-commerce ecosystem. The system interface connects with online payment services to facilitate secure transactions and with logistics services to track and manage shipments.
 
-**b) User Interfaces: **
+**b) User Interfaces:**
 The user interface is designed to be intuitive and easy to use. It includes product listing pages, user profiles and an advanced search panel. It connects directly to the system database to retrieve up-to-date listing and user profile information.
 
 **c) Hardware Interfaces:** The platform is compatible with standard devices. 
