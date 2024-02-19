@@ -65,37 +65,20 @@ System operations include creating and managing user profiles, publishing produc
 **h) Site Adequacy Requirements:**
 The platform requires Internet connectivity for optimal operation. The user interface is designed to be compatible with different screen sizes and web browsers. Image loading is optimized to facilitate a smooth experience, even on low speed connections.
 
-Funciones del producto
+### 1.3.2 Product functions:
+* _Apparel Listing Portal:_ Allows users to create personal profiles, facilitates the uploading of images and detailed descriptions of garments, and allows you to set prices and terms for listings.
 
-1. Portal de Listado de Ropa:
+* _Search and Filter Engine:_ Offers advanced search by categories, sizes, brands, etc. and provides filtering functions to improve the accuracy of results.
 
-Permite a los usuarios crear perfiles personales, facilita la carga de imágenes y descripciones detalladas de prendas y permite establecer precios y condiciones para los listados.
+* _Transaction Management System:_ Implements shopping carts to consolidate multiple items, integrates secure payment gateways to ensure safe transactions, and facilitates shipment tracking and delivery confirmation.
 
-2. Motor de Búsqueda y Filtrado:
+* _User Profiles and Evaluations:_ Allows users to create, manage and customize profiles, Includes an evaluation and feedback system after each transaction, fosters trust building and transparency in the community.
 
-Ofrece una búsqueda avanzada por categorías, tallas, marcas, etc. y proporciona funciones de filtrado para mejorar la precisión de los resultados.
+* _Benefits and Added Value:_ Contributes to environmental sustainability by reusing garments, fosters the circular economy by extending the useful life of clothing, and builds a community committed to environmental responsibility and conscious consumption.
 
-3. Sistema de Gestión de Transacciones:
+* _Future Vision:_ It aspires to become the leading online platform for buying and selling used clothing, seeks to be a benchmark in sustainability and responsible consumption and plans to grow continuously, incorporating innovative features and consolidating a positive and sustainable digital space.
 
-Implementa carritos de compras para consolidar múltiples artículos, integra pasarelas de pago seguras para garantizar transacciones seguras y facilita el seguimiento de envíos y la confirmación de entrega.
-
-4. Perfiles de Usuario y Evaluaciones:
-
-Permite a los usuarios crear, gestionar y personalizar perfiles, Incluye un sistema de evaluación y comentarios después de cada transacción, fomenta la construcción de confianza y transparencia en la comunidad.
-
-5. Beneficios y Valor Agregado:
-
-Contribuye a la sostenibilidad ambiental mediante la reutilización de prendas, fomenta la economía circular al prolongar la vida útil de la ropa y construye una comunidad comprometida con la responsabilidad ambiental y el consumo consciente.
-
-
-
-
-6. Visión Futura:
-
-Aspira a convertirse en la principal plataforma en línea para la compra y venta de ropa usada, busca ser un referente en sostenibilidad y consumo responsable y planea crecer continuamente, incorporando características innovadoras y consolidando un espacio digital positivo y sostenible.
-
-Características de usuario
-
+### 1.3.3 User characteristics:
 Usuarios Vendedores:
 
 Características Generales:
