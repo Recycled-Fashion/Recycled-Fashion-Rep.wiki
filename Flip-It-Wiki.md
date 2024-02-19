@@ -96,56 +96,24 @@ They may have different levels of comfort with online transactions.
 * _General Characteristics:_ Possible variability in motor and visual abilities and may require accessibility features.
 * _Influences on Usability:_ The platform must be compatible with assistive technologies and will require a design that facilitates navigation for users with varying abilities.
 
-**General Comments:** The user interface will be designed considering diversity of abilities and experience, educational resources will be provided for users less familiar with online shopping, and accessibility features will be integrated to ensure an inclusive experience for all users.
+**General Comments:** 
+The user interface will be designed considering diversity of abilities and experience, educational resources will be provided for users less familiar with online shopping, and accessibility features will be integrated to ensure an inclusive experience for all users.
 
-Limitaciones
+### 1.3.4. Limitations:
+**a) Regulatory Policies:** You must comply with local and international regulations related to data privacy and online transactions.
+**b) Hardware Limitations:** The platform is designed to run on standard devices, and its performance is subject to the quality of the user's Internet connection.
+**c) Interfaces with Other Applications:** Integrates with external payment and logistics services via API for secure transactions and shipment tracking.
+d) Parallel Operation: No need for parallel operations is foreseen, as the platform is focused on used clothing buying and selling transactions.
+e) Audit Functions: Implements audit functions to ensure transparency in transactions and reliability of user profiles.
+f) Control Functions: Provides controls for the management of profiles, listings and evaluations, ensuring a safe and ethical experience.
+g) Signal Exchange Protocols: Uses HTTPS protocols for secure communications between client and server.
+h) Quality Requirements: The platform strives to provide a consistent and efficient user experience, optimizing image loading and speed of operations.
+i) Criticality of the Application: The platform is essential for conducting transactions for the purchase and sale of used clothing, but its criticality is not related to safety or public health.
+j) Safety and Security Considerations: Security measures are implemented to protect user information and ensure secure transactions.
+k) Physical/Mental Considerations: It will be designed with accessibility in mind, considering diverse user abilities and experience.
 
-a) Políticas Regulatorias:
+## 1.4. Definitions:
 
-Debe cumplir con las regulaciones locales e internacionales relacionadas con la privacidad de datos y transacciones en línea.
-
-b) Limitaciones de Hardware:
-
-La plataforma está diseñada para funcionar en dispositivos estándar, y su rendimiento está sujeto a la calidad de la conexión a Internet del usuario.
-
-c) Interfaces con Otras Aplicaciones:
-
-Se integra con servicios externos de pago y logística mediante API para transacciones seguras y seguimiento de envíos.
-
-d) Operación Paralela:
-
-No se prevé la necesidad de operaciones paralelas, ya que la plataforma se centra en transacciones de compra y venta de ropa usada.
-
-e) Funciones de Auditoría:
-
-Implementa funciones de auditoría para garantizar la transparencia en las transacciones y la confiabilidad de los perfiles de usuario.
-
-f) Funciones de Control:
-
-Proporciona controles para la gestión de perfiles, listados y evaluaciones, asegurando una experiencia segura y ética.
-
-g) Protocolos de Intercambio de Señales:
-
-Utiliza protocolos HTTPS para comunicaciones seguras entre el cliente y el servidor.
-
-h) Requisitos de Calidad:
-
-La plataforma se esfuerza por ofrecer una experiencia de usuario consistente y eficiente, optimizando la carga de imágenes y la velocidad de las operaciones.
-
-i) Criticidad de la Solicitud:
-
-La plataforma es esencial para la realización de transacciones de compra y venta de ropa usada, pero su criticidad no está relacionada con la seguridad o la salud pública.
-
-j) Consideraciones de Seguridad y Protección:
-
-Se implementan medidas de seguridad para proteger la información del usuario y garantizar transacciones seguras.
-
-k) Consideraciones Físicas/Mentales:
-
-Se diseñará pensando en la accesibilidad, considerando diversas habilidades y experiencia de los usuarios.
-
-
-Definiciones
 
 Acrónimos y Abreviaturas:
 
