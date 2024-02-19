@@ -1,4 +1,4 @@
-## 1. Introduction:
+# 1. Introduction:
 ## 1.1 Purpose:
 The main objective of this software is to establish an online platform dedicated to the buying and selling of used clothing. The goal is to facilitate a virtual space where users can efficiently and securely list, browse and purchase second-hand clothing.
 Motivated by the scarcity of platforms specialized in the commercialization of used clothing, our software seeks to fill this gap in the market, providing users with a unique experience for the transaction of previously used clothing, thus providing a solution to environmental problems related to the mass production of these garments, promoting a responsible use of the economy as it forms a culture of consumption and through this model gives great reliability to customers and is an opportunity as there is a shortage in this type of platforms.
