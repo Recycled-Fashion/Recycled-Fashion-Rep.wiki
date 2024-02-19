@@ -22,7 +22,7 @@ Motivated by the scarcity of platforms specialized in the commercialization of u
 
 The platform's main objective is to provide users with an efficient and secure virtual environment to buy and sell used clothes.
 * _Benefits:_ It fosters environmental sustainability by promoting the reuse of garments, contributing to the reduction of textile waste.
-* _Objectives:_ To establish a community committed to responsible consumption practices, providing a buying and selling experience centred on trust and transparency.
+* _Objectives:_ To establish a community committed to responsible consumption practices, providing a buying and selling experience centered on trust and transparency.
 * _Goals:_ To facilitate an increasing number of successful transactions, build an engaged user base and contribute positively to the environment.
 
 **d) Consistency with Similar Statements:**
@@ -134,22 +134,16 @@ Security measures are implemented to protect user information and ensure secure 
 It will be designed with accessibility in mind, considering diverse user abilities and experience.
 
 ## 1.4. Definitions:
+**Acronyms and Abbreviations:**
+* _API:_ Application Programming Interface.
+* _HTTPS:_ Hypertext Transfer Protocol Secure.
 
+**Technical Concepts:**
+* _Circular Economy:_ Economic model that promotes the reuse and extension of the useful life of products to reduce waste and promote sustainability.
+* _User Interface (UI):_ Space where the interaction between humans and machines occurs, facilitating the operation and control of the software.
+* _API (Application Programming Interface):_ Set of rules and definitions that allows applications to communicate with each other.
+* _HTTPS protocol:_ Secure communication protocol over a computer network used in the World Wide Web.
 
-Acrónimos y Abreviaturas:
+**General Remarks:**
+The definitions provided are essential for a clear understanding of the SRS document and consistent use of these terms throughout the document is recommended to avoid confusion.
 
--API: Interfaz de Programación de Aplicaciones.
--HTTPS: Protocolo de Transferencia de Hipertexto Seguro.
-Conceptos Técnicos:
-
--Economía Circular: Modelo económico que promueve la reutilización y prolongación de la vida útil de productos para reducir residuos y fomentar la sostenibilidad.
-
--Interfaz de Usuario (UI): Espacio donde la interacción entre humanos y máquinas ocurre, facilitando la operación y control del software.
-
--API (Interfaz de Programación de Aplicaciones): Conjunto de reglas y definiciones que permite a las aplicaciones comunicarse entre sí.
-
--Protocolo HTTPS: Protocolo de comunicación segura sobre una red de computadoras utilizado en la World Wide Web.
-
-Observaciones Generales:
-
-Las definiciones proporcionadas son esenciales para una comprensión clara del documento SRS y se recomienda el uso consistente de estos términos a lo largo del documento para evitar confusiones.
