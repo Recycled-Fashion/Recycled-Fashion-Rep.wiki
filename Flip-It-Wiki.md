@@ -1,5 +1,3 @@
-# Flip It Wiki
-
 ## 1. Introduction:
 ## 1.1 Purpose:
 The main objective of this software is to establish an online platform dedicated to the buying and selling of used clothing. The goal is to facilitate a virtual space where users can efficiently and securely list, browse and purchase second-hand clothing.
