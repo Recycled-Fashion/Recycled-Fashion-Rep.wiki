@@ -79,26 +79,16 @@ The platform requires Internet connectivity for optimal operation. The user inte
 * _Future Vision:_ It aspires to become the leading online platform for buying and selling used clothing, seeks to be a benchmark in sustainability and responsible consumption and plans to grow continuously, incorporating innovative features and consolidating a positive and sustainable digital space.
 
 ### 1.3.3 User characteristics:
-Usuarios Vendedores:
+**Vendor Users:**
+* _General Characteristics:_ Mostly individuals and small businesses and variety in educational levels and online sales experience.
+* _Influences on Usability:_ Intuitive and easy to use user interface is valued due to diversity in experience levels and may have varied technical knowledge, from beginners to more advanced users.
 
-Características Generales:
-
-Mayormente individuos y pequeños comercios y variedad en niveles educativos y experiencia en ventas en línea.
-
-Influencias en la Usabilidad:
-
-Se valora una interfaz de usuario intuitiva y fácil de usar debido a la diversidad en niveles de experiencia y pueden tener conocimientos técnicos variados, desde principiantes hasta usuarios más avanzados.
-
-Usuarios Compradores:
-
-Características Generales:
-
-Diversidad en edades y antecedentes educativos y variedad en experiencia en compras en línea.
-
-Influencias en la Usabilidad:
-
-Se beneficiarán de una interfaz simple y accesible.
-Pueden tener diferentes niveles de comodidad con las transacciones en línea.
+Buyer Users:
+General Characteristics:
+Diversity in ages and educational backgrounds and variety in online shopping experience.
+Influences on Usability:
+They will benefit from a simple and accessible interface.
+They may have different levels of comfort with online transactions.
 
 Usuarios Ambientalmente Conscientes:
 
