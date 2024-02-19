@@ -323,17 +323,17 @@ Validate listing information for accuracy and completeness.
 
 _User Profile Information:_
 
-    **a) Types of Information:** The database will store comprehensive user profiles, including personal details, transaction history, and user preferences.
+   **a) Types of Information:** The database will store comprehensive user profiles, including personal details, transaction history, and user preferences.
 
-    **b) Frequency of Use:** User profiles are frequently accessed during login, profile customization, and transaction management processes.
+   **b) Frequency of Use:** User profiles are frequently accessed during login, profile customization, and transaction management processes.
 
-    **c) Accessing Capabilities:** Read and write access is granted to users for updating personal information, managing transactions, and viewing profiles.
+   **c) Accessing Capabilities:** Read and write access is granted to users for updating personal information, managing transactions, and viewing profiles.
 
-    **d) Data Entities and Relationships:** User profiles are linked to clothing listings, transactions, and reviews, establishing key relationships for personalized user experiences.
+   **d) Data Entities and Relationships:** User profiles are linked to clothing listings, transactions, and reviews, establishing key relationships for personalized user experiences.
 
-    **e) Integrity Constraints:** Unique identifiers (e.g., usernames) and relational constraints ensure the accuracy and consistency of user profile information.
+   **e) Integrity Constraints:** Unique identifiers (e.g., usernames) and relational constraints ensure the accuracy and consistency of user profile information.
 
-    **f) Data Retention Requirements:** User profiles are retained for the long term to maintain historical transaction data and user preferences.
+   **f) Data Retention Requirements:** User profiles are retained for the long term to maintain historical transaction data and user preferences.
 
 _Clothing Listing Details:_
 
