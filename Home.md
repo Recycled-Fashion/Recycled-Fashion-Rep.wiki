@@ -1,6 +1,6 @@
 # Flip It Wiki
 
-# ## 1. Introduction:
+# 1. Introduction:
 ## 1.1 Purpose:
 The main objective of this software is to establish an online platform dedicated to the buying and selling of used clothing. The goal is to facilitate a virtual space where users can efficiently and securely list, browse and purchase second-hand clothing.
 Motivated by the scarcity of platforms specialized in the commercialization of used clothing, our software seeks to fill this gap in the market, providing users with a unique experience for the transaction of previously used clothing, thus providing a solution to environmental problems related to the mass production of these garments, promoting a responsible use of the economy as it forms a culture of consumption and through this model gives great reliability to customers and is an opportunity as there is a shortage in this type of platforms.
@@ -28,6 +28,7 @@ The platform's main objective is to provide users with an efficient and secure v
 * _Goals:_ To facilitate an increasing number of successful transactions, build an engaged user base and contribute positively to the environment.
 
 **d) Consistency with Similar Statements:**
+
 This scope is aligned with the vision to promote sustainability and the circular economy, as described in the higher level specification. Furthermore, it is aligned with the responsible consumption principles outlined in the initial vision of the project.
 
 ## 1.3 Product overview:
