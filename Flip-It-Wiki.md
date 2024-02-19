@@ -100,17 +100,28 @@ They may have different levels of comfort with online transactions.
 The user interface will be designed considering diversity of abilities and experience, educational resources will be provided for users less familiar with online shopping, and accessibility features will be integrated to ensure an inclusive experience for all users.
 
 ### 1.3.4. Limitations:
-**a) Regulatory Policies:** You must comply with local and international regulations related to data privacy and online transactions.
-**b) Hardware Limitations:** The platform is designed to run on standard devices, and its performance is subject to the quality of the user's Internet connection.
-**c) Interfaces with Other Applications:** Integrates with external payment and logistics services via API for secure transactions and shipment tracking.
-d) Parallel Operation: No need for parallel operations is foreseen, as the platform is focused on used clothing buying and selling transactions.
-e) Audit Functions: Implements audit functions to ensure transparency in transactions and reliability of user profiles.
-f) Control Functions: Provides controls for the management of profiles, listings and evaluations, ensuring a safe and ethical experience.
-g) Signal Exchange Protocols: Uses HTTPS protocols for secure communications between client and server.
-h) Quality Requirements: The platform strives to provide a consistent and efficient user experience, optimizing image loading and speed of operations.
-i) Criticality of the Application: The platform is essential for conducting transactions for the purchase and sale of used clothing, but its criticality is not related to safety or public health.
-j) Safety and Security Considerations: Security measures are implemented to protect user information and ensure secure transactions.
-k) Physical/Mental Considerations: It will be designed with accessibility in mind, considering diverse user abilities and experience.
+**a) Regulatory Policies:** 
+You must comply with local and international regulations related to data privacy and online transactions.
+**b) Hardware Limitations:** 
+The platform is designed to run on standard devices, and its performance is subject to the quality of the user's Internet connection.
+**c) Interfaces with Other Applications:** 
+Integrates with external payment and logistics services via API for secure transactions and shipment tracking.
+**d) Parallel Operation:** 
+No need for parallel operations is foreseen, as the platform is focused on used clothing buying and selling transactions.
+**e) Audit Functions:** 
+Implements audit functions to ensure transparency in transactions and reliability of user profiles.
+**f) Control Functions:** 
+Provides controls for the management of profiles, listings and evaluations, ensuring a safe and ethical experience.
+**g) Signal Exchange Protocols:** 
+Uses HTTPS protocols for secure communications between client and server.
+**h) Quality Requirements:** 
+The platform strives to provide a consistent and efficient user experience, optimizing image loading and speed of operations.
+**i) Criticality of the Application:** 
+The platform is essential for conducting transactions for the purchase and sale of used clothing, but its criticality is not related to safety or public health.
+**j) Safety and Security Considerations:** 
+Security measures are implemented to protect user information and ensure secure transactions.
+**k) Physical/Mental Considerations:** 
+It will be designed with accessibility in mind, considering diverse user abilities and experience.
 
 ## 1.4. Definitions:
 
