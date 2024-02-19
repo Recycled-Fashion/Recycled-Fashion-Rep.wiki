@@ -149,9 +149,11 @@ The definitions provided are essential for a clear understanding of the SRS docu
 
 # 2 References:
 **a) Sample input/output formats, descriptions of cost analysis studies, or results of user surveys:**
+
 _Sample input/output formats:_
+
 * _Input format for listing a clothing item for sale:_
-  * Title
+  - Title
   - Description
   - Price
   - Size
@@ -159,7 +161,8 @@ _Sample input/output formats:_
   - Photos of the item
   - Category (e.g., tops, bottoms, dresses)
   - Shipping details (optional)
-- Output format for search results:
+
+* _Output format for search results:_
   - List of clothing items matching search criteria
   - Thumbnail image
   - Title
@@ -168,24 +171,27 @@ _Sample input/output formats:_
   - Condition
   - Rating (if available)
 
-Cost analysis studies:
-- A study analyzing the potential revenue streams and associated costs for running the platform, including development, maintenance, marketing, and transaction processing fees.
+* _Cost analysis studies:_
+A study analyzing the potential revenue streams and associated costs for running the platform, including development, maintenance, marketing, and transaction processing fees.
 
-Results of user surveys:
-- Survey findings regarding user preferences, pain points in existing online marketplaces, desired features, and concerns about security and trustworthiness.
+* _Results of user surveys:_
+Survey findings regarding user preferences, pain points in existing online marketplaces, desired features, and concerns about security and trustworthiness.
 
-b) Supporting or background information that can help the readers of the SRS:
-- Overview of the fashion industry and the environmental impact of clothing production and waste.
-- Statistics on the growth of online retail and the popularity of secondhand clothing marketplaces.
-- Information about competitors in the online clothing resale space and their strengths and weaknesses.
+**b) Supporting or background information that can help the readers of the SRS:**
 
-c) A description of the problems to be solved by the software:
-- Lack of trust and security concerns in online clothing transactions.
-- Limited options for buying and selling secondhand clothing in a user-friendly and secure environment.
-- Environmental concerns related to fast fashion and textile waste.
-- Desire for a platform that simplifies the process of listing and purchasing clothing items while ensuring fair and secure transactions.
+* Overview of the fashion industry and the environmental impact of clothing production and waste.
+* Statistics on the growth of online retail and the popularity of secondhand clothing marketplaces.
+* Information about competitors in the online clothing resale space and their strengths and weaknesses.
 
-d) Special packaging instructions for the code and the media to meet security, export, initial loading, or other requirements:
+**c) A description of the problems to be solved by the software:**
+
+* Lack of trust and security concerns in online clothing transactions.
+* Limited options for buying and selling secondhand clothing in a user-friendly and secure environment.
+* Environmental concerns related to fast fashion and textile waste.
+* Desire for a platform that simplifies the process of listing and purchasing clothing items while ensuring fair and secure transactions.
+
+**d) Special packaging instructions for the code and the media to meet security, export, initial loading, or other requirements:**
+
 Special packaging instructions for code and media are considered part of the requirements to ensure compliance with security standards, export regulations, and efficient initial loading processes. We are planning to have a specific packaging of the product, so the sales are standardized. 
 
 
