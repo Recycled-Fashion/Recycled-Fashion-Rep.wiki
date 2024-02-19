@@ -148,16 +148,3 @@ It will be designed with accessibility in mind, considering diverse user abiliti
 The definitions provided are essential for a clear understanding of the SRS document and consistent use of these terms throughout the document is recommended to avoid confusion.
 
 # 3. Specific Requirements
-
-## Functional Requirements:
-Functional requirements define the fundamental actions and capabilities that the software system must perform to meet our intended objectives. These requirements are crucial as they guide the development process, ensuring that the system delivers the necessary features and functionalities to fulfill the platform's purpose effectively.
-
-* _User Profile Creation:_ Users must be able to create personal profiles. This functionality is necessary to establish a user's identity on the platform, providing a personalized space for managing listings and facilitating trust within the community.
-
-* _Clothing Listing:_ Users should be able to upload images, provide detailed descriptions, and set prices for clothing items. Enabling users to list clothing items with comprehensive information is essential for creating informative and attractive listings, promoting successful transactions.
-
-* _Advanced Search and Filtering:_ The platform must offer advanced search options based on categories, sizes, brands, etc. Advanced search and filtering enhance the user experience by allowing efficient exploration and discovery of specific clothing items tailored to individual preferences.
-
-* _Transaction Management:_ Implement shopping carts, secure payment gateways, and shipment tracking. This functionality is crucial for facilitating smooth and secure transactions, providing users with a seamless experience from item selection to final delivery.
-
-* _User Profiles with Evaluations:_ Users should be able to create, manage, and customize profiles, including a system for evaluating and leaving feedback after each transaction. User profiles with evaluations contribute to building trust and transparency within the community, enhancing the overall reliability of the platform.
