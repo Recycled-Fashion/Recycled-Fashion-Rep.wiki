@@ -27,8 +27,7 @@ The platform's main objective is to provide users with an efficient and secure v
 * _Objectives:_ To establish a community committed to responsible consumption practices, providing a buying and selling experience centred on trust and transparency.
 * _Goals:_ To facilitate an increasing number of successful transactions, build an engaged user base and contribute positively to the environment.
 
-** d) Consistency with Similar Statements: **
-
+**d) Consistency with Similar Statements:**
 This scope is aligned with the vision to promote sustainability and the circular economy, as described in the higher level specification. Furthermore, it is aligned with the responsible consumption principles outlined in the initial vision of the project.
 
 ## 1.3 Product overview:
