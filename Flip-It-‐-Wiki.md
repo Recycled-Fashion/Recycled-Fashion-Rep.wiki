@@ -396,7 +396,7 @@ _System Logs for Auditing:_
 **1. Integration with Legacy Systems:**
 Our system design needs to smoothly work with existing legacy systems used by third-party payment gateways and logistics services. This means we can't make big changes to how things currently work. We have to keep things compatible. We want to keep offering the same payment and logistics services without interruption. Plus, it's a must to follow external rules and standards.
 
-**2. Data Storage in Online Repository: **
+**2. Data Storage in Online Repository:**
 Some really important data, like user profiles and transactions, has to be kept safe in an online storage system. This is non-negotiable. Storing this crucial info online gives us backup options and makes sure our data stays safe and accessible. We're doing this to beef up security and make sure we don't lose any data, ever.
 
 **3. Compliance with Privacy Regulations:**
