@@ -435,7 +435,7 @@ foto y explicacion sobre el diagrama
 * **Link to the repository Readme of the login:** https://github.com/Recycled-Fashion/Recycled-Fashion-Rep/blob/main/Mockup%20Login/Readme.txt
 
 # 4. Video:
-Link to the explanatory video: https://youtu.be/0Fs3eEx1nS8
+* **Link to the explanatory video: https://youtu.be/0Fs3eEx1nS8**
 
 # 5. Project Management: 
 indicar las actividades realizadas por cada uno de los integrantes del equipos, las dificultades presentadas, los elementos que quedaron pendientes de acuerdo a lo solicitado para la entrega y los objetivos o tareas planeadas para la próxima entrega,
