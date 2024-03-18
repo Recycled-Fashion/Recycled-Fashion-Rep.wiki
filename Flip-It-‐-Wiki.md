@@ -438,4 +438,11 @@ foto y explicacion sobre el diagrama
 * **Link to the explanatory video: https://youtu.be/0Fs3eEx1nS8**
 
 # 5. Project Management: 
-indicar las actividades realizadas por cada uno de los integrantes del equipos, las dificultades presentadas, los elementos que quedaron pendientes de acuerdo a lo solicitado para la entrega y los objetivos o tareas planeadas para la próxima entrega,
+
+**General:** Among all the members of the group we worked on the corresponding diagrams in order to make clear the whole structure of the company and facilitate future deliveries. It has been very difficult to connect everything to a database, however we continue working on this. 
+
+**Jose Manuel Carvajal:** I made all the functional interface on the login button. It is pending for future deliveries the login button connected to the main page and save all the information in SQL. 
+
+**Andres Suarez Rios:** I made the main interface (landing page). It is pending for future deliveries to connect the main page to a SQL database.
+
+**Samuel Alarcon:** Added the filter bar on the garments to the main page. It is pending for future deliveries to organize the sidebar and make all filters 100% functional.
