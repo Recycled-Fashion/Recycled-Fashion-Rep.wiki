@@ -416,11 +416,13 @@ Everything needs to be super secure. All communication between the client and se
 # Release 2:
 # 1. Architecture & Data:
 ## 1.1. Deployment Diagram: 
+Link to the Deployment Diagram:
 foto y explicacion sobre el diagrama
 ## 1.2. Component Diagram: 
+Link to the Component Diagram:
 foto y explicacion sobre el diagrama
 ## 1.3. Data Model: 
-![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fbrandemia.org%2Fla-historia-del-logo-de-apple-y-nuestra-despedida-a-un-genio&psig=AOvVaw0OCTeXSzLwOmKVjgLsKrTO&ust=1710862344260000&source=images&cd=vfe&opi=89978449&ved=0CBMQjRxqFwoTCKinvIOR_oQDFQAAAAAdAAAAABAE)
+Link to the Data Model image:
 foto y explicacion sobre el diagrama
 
 # 2. Mockups: 
