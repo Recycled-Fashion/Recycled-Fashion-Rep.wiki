@@ -426,7 +426,7 @@ foto y explicacion sobre el diagrama
 subir el link del repositorio donde esten todos los archivos 
 
 # 3. Readme File: 
-include instructions for running the program, along with any necessary commands and their respective parameters
+
 
 # 4. Video:
 Link to the explanatory video: https://youtu.be/0Fs3eEx1nS8
