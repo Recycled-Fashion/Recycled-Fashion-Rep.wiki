@@ -423,10 +423,13 @@ foto y explicacion sobre el diagrama
 foto y explicacion sobre el diagrama
 
 # 2. Mockups: 
-subir el link del repositorio donde esten todos los archivos 
+Link to the repository where you can find images about the catalog (1): https://github.com/Recycled-Fashion/Recycled-Fashion-Rep/blob/main/Mockup%20Cat%C3%A1logo/Mockup.jpg
+Link to the repository where you can find images about the catalog (2): https://github.com/Recycled-Fashion/Recycled-Fashion-Rep/blob/main/Mockup%20Cat%C3%A1logo/Mockup%20(Continuaci%C3%B3n).jpg
+Link to the repository where you can find images about the login: https://github.com/Recycled-Fashion/Recycled-Fashion-Rep/blob/main/Mockup%20Login/captura%20registro.png
 
 # 3. Readme File: 
-
+Link to the repository Readme of the catalog: https://github.com/Recycled-Fashion/Recycled-Fashion-Rep/blob/main/Mockup%20Cat%C3%A1logo/Readme.txt
+Link to the repository Readme of the login: https://github.com/Recycled-Fashion/Recycled-Fashion-Rep/blob/main/Mockup%20Login/Readme.txt
 
 # 4. Video:
 Link to the explanatory video: https://youtu.be/0Fs3eEx1nS8
