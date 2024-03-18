@@ -414,3 +414,19 @@ We're planning ahead. Our system needs to handle more users and extra features d
 Everything needs to be super secure. All communication between the client and server has to be encrypted using HTTPS. No shortcuts here. We're using top-notch security measures to protect user data during transactions. Keeping things secure is non-negotiable, and we want to follow the best practices in security.
 
 # Entrega 2:
+# 1. Architecture & Data:
+## 1.1. Deployment Diagram: foto y explicacion sobre el diagrama
+## 1.2. Component Diagram: foto y explicacion sobre el diagrama
+## 1.3. Data Model: foto y explicacion sobre el diagrama
+
+# 2. Mockups: 
+subir el link del repositorio donde esten todos los archivos 
+
+# 3. Readme File: 
+include instructions for running the program, along with any necessary commands and their respective parameters
+
+# 4. Video:
+Link to the explanatory video: https://youtu.be/0Fs3eEx1nS8
+
+# 5. Project Management: 
+indicar las actividades realizadas por cada uno de los integrantes del equipos, las dificultades presentadas, los elementos que quedaron pendientes de acuerdo a lo solicitado para la entrega y los objetivos o tareas planeadas para la próxima entrega,
