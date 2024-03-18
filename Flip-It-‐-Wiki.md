@@ -412,3 +412,5 @@ We're planning ahead. Our system needs to handle more users and extra features d
 
 **5. Secure Communication Protocols:**
 Everything needs to be super secure. All communication between the client and server has to be encrypted using HTTPS. No shortcuts here. We're using top-notch security measures to protect user data during transactions. Keeping things secure is non-negotiable, and we want to follow the best practices in security.
+
+# Entrega 2:
