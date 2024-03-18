@@ -415,9 +415,12 @@ Everything needs to be super secure. All communication between the client and se
 
 # Entrega 2:
 # 1. Architecture & Data:
-## 1.1. Deployment Diagram: foto y explicacion sobre el diagrama
-## 1.2. Component Diagram: foto y explicacion sobre el diagrama
-## 1.3. Data Model: foto y explicacion sobre el diagrama
+## 1.1. Deployment Diagram: 
+foto y explicacion sobre el diagrama
+## 1.2. Component Diagram: 
+foto y explicacion sobre el diagrama
+## 1.3. Data Model: 
+foto y explicacion sobre el diagrama
 
 # 2. Mockups: 
 subir el link del repositorio donde esten todos los archivos 
