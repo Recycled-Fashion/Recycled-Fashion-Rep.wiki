@@ -418,15 +418,18 @@ Everything needs to be super secure. All communication between the client and se
 
 ## 1.1. Deployment Diagram: 
 This diagram shows how our application is deployed and distributed in a production environment. In our company, the deployment diagram should include:
-**Link to the Deployment Diagram:** 
+
+* **Link to the Deployment Diagram:** 
 
 ## 1.2. Component Diagram: 
 This diagram represents the various components that make up our application to buy and sell used and new clothes. In our company, this diagram should include:
-**Link to the Component Diagram:** 
+
+* **Link to the Component Diagram:** 
 
 ## 1.3. Data Model: 
 This model describes how information is organized and related in our application's database. In our company, the data model should include:
-**Link to the Data Model image:** 
+
+* **Link to the Data Model image:** 
 
 # 2. Mockups: 
 * **Link to the repository where you can find images about the catalog (1):** https://github.com/Recycled-Fashion/Recycled-Fashion-Rep/blob/main/Mockup%20Cat%C3%A1logo/Mockup.jpg
