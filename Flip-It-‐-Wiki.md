@@ -1,7 +1,7 @@
 # Release 1:
 
 # Video presentacion:
-https://www.youtube.com/watch?v=Pl6sqoTH7fA
+https://youtu.be/9aVapLtltVc
 
 # 1. Introduction:
 ## 1.1 Purpose:
